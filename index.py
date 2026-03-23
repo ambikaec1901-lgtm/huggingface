@@ -205,5 +205,7 @@ with gr.Blocks() as demo:
     sent_btn.click(analyze_sentiment, inputs=sent_input, outputs=sent_output)
     img_btn.click(generate_caption, inputs=img_input, outputs=img_output)
 
+app = demo.app
+
 if __name__ == "__main__":
     demo.launch(theme=theme, css=custom_css)

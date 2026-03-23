@@ -2,10 +2,11 @@
   "name": "huggingface-space",
   "version": "1.0.0",
   "description": "Hugging Face Space Bridge",
-  "main": "app.py",
+  "main": "index.py",
   "scripts": {
-    "dev": "python app.py",
-    "start": "python app.py",
+    "dev": "python index.py",
+    "start": "python index.py",
+    "app": "python index.py",
     "install-deps": "pip install -r requirements.txt"
   },
   "keywords": [],
